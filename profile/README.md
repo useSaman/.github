@@ -18,16 +18,16 @@ SSO, and a REST API. In English and German, light and dark.
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/usesaman/docs/main/src/public/screenshots/backlog.png" alt="Boards"><br><b>Boards</b><br>Kanban and Scrum with backlog, sprints and workflows.</td>
-<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/usesaman/docs/main/src/public/screenshots/issue.png" alt="Issues"><br><b>Issues</b><br>Status, fields, checklists, links and history.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/usesaman/saman/main/docs/images/backlog.png" alt="Boards"><br><b>Boards</b><br>Kanban and Scrum with backlog, sprints and workflows.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/usesaman/saman/main/docs/images/issue.png" alt="Issues"><br><b>Issues</b><br>Status, fields, checklists, links and history.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/usesaman/docs/main/src/public/screenshots/servicedesk-portal.png" alt="Service desk portal"><br><b>Service desk portal</b><br>Customers ask and follow their requests.</td>
-<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/usesaman/docs/main/src/public/screenshots/servicedesk-agent.png" alt="Agent view"><br><b>Agent view</b><br>Reply to the customer or note internally.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/usesaman/saman/main/docs/images/servicedesk-portal.png" alt="Service desk portal"><br><b>Service desk portal</b><br>Customers ask and follow their requests.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/usesaman/saman/main/docs/images/servicedesk-agent.png" alt="Agent view"><br><b>Agent view</b><br>Reply to the customer or note internally.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/usesaman/docs/main/src/public/screenshots/ops-alerts.png" alt="Operations"><br><b>Operations</b><br>Alerts from your monitoring, with escalations.</td>
-<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/usesaman/docs/main/src/public/screenshots/ops-oncall.png" alt="On call"><br><b>On call</b><br>Schedules, handovers and overrides.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/usesaman/saman/main/docs/images/ops-alerts.png" alt="Operations"><br><b>Operations</b><br>Alerts from your monitoring, with escalations.</td>
+<td width="50%" valign="top"><img src="https://raw.githubusercontent.com/usesaman/saman/main/docs/images/ops-oncall.png" alt="On call"><br><b>On call</b><br>Schedules, handovers and overrides.</td>
 </tr>
 </table>
 
