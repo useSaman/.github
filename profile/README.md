@@ -1,12 +1,12 @@
 <div align="center">
 
-<a href="https://usesaman.github.io/frontend/"><img src="https://raw.githubusercontent.com/usesaman/.github/main/assets/banner.png" alt="Saman: Plan the work. Keep the data." width="100%"></a>
+<a href="https://usesaman.github.io/saman/demo/"><img src="https://raw.githubusercontent.com/usesaman/.github/main/assets/banner.png" alt="Saman: Plan the work. Keep the data." width="100%"></a>
 
-[![Release](https://img.shields.io/github/v/release/usesaman/backend?label=release&color=0b6b53)](https://github.com/usesaman/backend/releases/latest)
-[![License: MIT](https://img.shields.io/badge/license-MIT-0b6b53)](https://github.com/usesaman/backend/blob/main/LICENSE)
+[![Release](https://img.shields.io/github/v/release/usesaman/saman?label=release&color=0b6b53)](https://github.com/usesaman/saman/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-0b6b53)](https://github.com/usesaman/saman/blob/main/LICENSE)
 [![Images: amd64 and arm64](https://img.shields.io/badge/images-amd64%20%7C%20arm64-0b6b53)](https://github.com/orgs/usesaman/packages)
 
-### [Try the demo](https://usesaman.github.io/frontend/) &nbsp;·&nbsp; [Read the docs](https://usesaman.github.io/docs/) &nbsp;·&nbsp; [Install](https://github.com/usesaman/docs/blob/main/src/install.md) &nbsp;·&nbsp; [Discuss](https://github.com/usesaman/backend/discussions)
+### [Website](https://usesaman.github.io/saman/) &nbsp;·&nbsp; [Try the demo](https://usesaman.github.io/saman/demo/) &nbsp;·&nbsp; [Read the docs](https://usesaman.github.io/saman/docs/) &nbsp;·&nbsp; [Install](https://github.com/usesaman/saman/blob/main/apps/website/content/docs/install.md) &nbsp;·&nbsp; [Discuss](https://github.com/usesaman/saman/discussions)
 
 </div>
 
@@ -35,28 +35,26 @@ SSO, and a REST API. In English and German, light and dark.
 
 ```sh
 mkdir saman && cd saman
-curl -fsSLO https://raw.githubusercontent.com/usesaman/backend/main/deploy/docker-compose.yml
-curl -fsSL  https://raw.githubusercontent.com/usesaman/backend/main/deploy/.env.example -o .env
+curl -fsSLO https://raw.githubusercontent.com/usesaman/saman/main/deploy/docker-compose.yml
+curl -fsSL  https://raw.githubusercontent.com/usesaman/saman/main/deploy/.env.example -o .env
 # fill in .env, then
 docker compose up -d
 ```
 
-No Docker? [Install natively](https://github.com/usesaman/docs/blob/main/src/install-native.md) on Linux, NixOS, macOS or
+No Docker? [Install natively](https://github.com/usesaman/saman/blob/main/apps/website/content/docs/install-native.md) on Linux, NixOS, macOS or
 Windows Server.
 
 ## Repositories
 
 | | |
 | --- | --- |
-| [**backend**](https://github.com/usesaman/backend) | The server in Rust, migrations, Compose, Helm and native install |
-| [**frontend**](https://github.com/usesaman/frontend) | The web app in Next.js, and the demo |
-| [**docs**](https://github.com/usesaman/docs) | The documentation |
+| [**saman**](https://github.com/usesaman/saman) | The app itself: server in Rust, web app in Next.js, website and docs, Compose, Helm and native install |
 | [**extension-sdk**](https://github.com/usesaman/extension-sdk) | Build your own apps: schemas, bridge, UI kit and signing |
 | [**marketplace-example**](https://github.com/usesaman/marketplace-example) | An example of your own app repository |
 | [**app-timetracking**](https://github.com/usesaman/app-timetracking) | Time tracking as an app |
 
 > **Coming from "work"?** Saman is the new name of EversIT's work. The
-> [migration guide](https://github.com/usesaman/backend/tree/main/migrate) moves an existing installation over.
+> [migration guide](https://github.com/usesaman/saman/tree/main/migrate) moves an existing installation over.
 
 <div align="center">
 
